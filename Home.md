@@ -20,13 +20,54 @@ Submitted /2026
 
 # Results - Ada
 
-**Table 1: Example Table for Later**
-| Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? | Resistance without wire | Within tolerance? |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---: |
-|Brown black orange gold | 10000 ohm +/- 5% | 9500 ohm | 10500 ohm | 10330 ohm | Yes | 10329.9 ohm | Yes |
-|Blue grey red silver | 6800 ohm +/- 10% | 6120 ohm | 7480 ohm | 7310 ohm | Yes | 7309.9 ohm | Yes |
-|Yellow purple green gold | 4.7*10^6 ohm +/- 5% | 4.465*10^6 ohm | 4.935*10^6 ohm | 4.892*10^6 ohm | Yes | 4.892*10^6 ohm | Yes |
-|Red red gold gold | 2.2 ohm +/- 5% | 2.09 ohm | 2.31 ohm | 2.3 ohm | Yes | 2.2 ohm | Yes |
+**Table 1: Series Circuit**
+|Resistor | Stated Value (ohms) | True Value (ohms) | Voltage Drop (V)|
+|:-- | :--: | :--: | --:|
+|R1 | 1000 | 980 | 1.199|
+|R2 | 2200 | 2180 | 2.659|
+|R3 | 5100 | 5034 | 6.138|
+
+
+**Table 2: Parallel Circuit**
+|Current Label | Measured Value (A) |
+|:-- | --:|
+|I1 | 0.0018|
+|I2/3 | 0.00017|
+|I4 | 0.0000153|
+|I5/L | 0.00162|
+
+**Table 3: Part 2 Resistors**
+|Assigned Values (kohm) | Measured Values (kohm) | Voltage Across (V)|
+|:-- | :--: | --:|
+|4.7 | 4.749 | 8.48|
+|6.8 | 7.19 | 1.121|
+|15 | 15.21 | 2.375|
+|220 | 230.1 | 3.502|
+|2.2 | 2.168 | 3.503|
+
+**Table 4: KVL**
+|Voltage | Measured   Voltage (V) | Resistor (ohms) | Calculated   Voltages (V) | Power Dissipated (W)|
+|:-- | :--: | :--: | :--: | --:|
+|V1 | 8.48 | 4749 | 8.7482| 0.015264 |
+|V2 | 3.5 | 22400 | 3.808 | 0.000595 |
+|V3 | 3.502 | 230100 | 3.52053 | 5.35806E-05 |
+|V4 | 3.503 | 2168| 3.51216| 0.00567486 |
+
+**Table 5: Thevenin and Norton**
+|  | Measured | Calculated
+|:-- | :--: | --:|
+|Voltage across R4 (Vth) | 9.71 |  |
+|Norton Current (In) | 0.00253 |  |
+|Equivalent Resistance (Rth/Rn) | 25180 |  |
+
+
+
+
+
+
+
+
+
 
 
 # Discussion
