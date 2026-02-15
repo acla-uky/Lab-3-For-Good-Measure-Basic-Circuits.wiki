@@ -62,7 +62,7 @@ Next, using the measured currents and resistances, we calculated the expected vo
 |V3 | 3.502 | 230100 | 3.52053 | 5.38641E-05 |
 |V4 | 3.503 | 2168| 3.51216| 0.005689699 |
 
-Using the same equation, we would expect the power supply do deliver a power of .021582 W, which aligns with the sum of power dissipated by the circuit components being .02178 W.
+Using the same equation, we would expect the power supply to deliver a power of .021582 W, which aligns with the sum of power dissipated by the circuit components being .02178 W.
 
 [FIGURE OUT THEVENIN NORTON STUFF]
 
