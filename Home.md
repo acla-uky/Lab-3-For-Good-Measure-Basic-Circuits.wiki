@@ -2,8 +2,8 @@
 # Lab 3 – For Good Measure: Basic Circuits
 By: Ada Lasley and Allison Lundy
 
-Submitted /2026
-# Introduction
+Submitted 2/16/2026
+# Introduction - Ada
 
 
 # Methods/Tests - Allison
@@ -83,10 +83,10 @@ Using the same equation, we would expect the power supply to deliver a power of 
 
 
 
-# Discussion
+# Discussion - Allison 
 
 
-# Conclusion
+# Conclusion - Ada
 
 
 
