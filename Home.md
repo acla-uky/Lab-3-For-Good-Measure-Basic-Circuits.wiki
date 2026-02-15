@@ -7,15 +7,33 @@ Submitted 2/16/2026
 
 
 # Methods/Tests - Allison
-
-
+The first part of this lab was to learn how to effectively solder. This task was completed on a redboard as seen in image 1. The method followed was provided via a link in the lab manual. It essentially consisted of heating the copper lines, also known as traces, on the redboard itself, then holding the soldering iron to one side of the element being connected and the tin lead being held against the other and fed until completion. This practice can be seen in image 2 if it is looked at close enough. One thing that was essential was making sure the soldering iron was clean before starting a new spot. This was done by jabbing the hot iron into the ball of twisted brass. We were also given a tip outside of the tutorial document that it may be helpful to test a bit of the tin soldering lead on the hot iron before starting, so that practice was performed as well. As far as what was being soldered to the board, we followed the circuit provided in the lab manual. A reference is shown below in image 3. 
 
 <p align="center">
-  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/9811ddde-3a73-4d66-9613-a6ca6ecfae06" 
-  <br>
+  <img width="380" height="375" alt="image" src= "https://github.com/user-attachments/assets/7c82bf32-349a-4682-a3f7-ab27d501293e"
+<br>
   <em>
-  <br> Figure 8. The connection of DMM to o-scope. </em>
+  <br> Image 1. Top view of redboard after circuit was completed and soldered </em>
 </p>
+
+<p align="center">
+  <img width="380" height="375" alt="image" src="https://github.com/user-attachments/assets/7ac11135-2374-4d50-b4bf-2970cce27a3b"
+<br>
+  <em>
+  <br> Image 2. Soldering technique on resistor </em>
+</p>
+
+<p align="center">
+  <img width="201" height="203" alt="Screenshot 2026-02-15 at 3 20 16 PM" src="https://github.com/user-attachments/assets/484d8a98-d281-417b-8b38-e5be14d68fd1" />
+<br>
+  <em>
+  <br> Image 3. Reference circuit diagram for circuit built on redboard </em>
+</p>
+
+The second objective of this lab was to effectively analyze Kirchoff's Voltage and Current Laws and to apply Thevenin's theorems to the analysis of circuits. This was first done with our previously soldered circuit. The Direct Current Power Supply (DCPS) was used as the voltage source for this part. The voltage drop across each resistor was measured and recorded. we measured each resistor by placing the Digital Multimeter (DMM)in series with the element being analyzed. This method can be seen below in image 4. 
+
+
+
 
 
 # Results - Ada
