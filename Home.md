@@ -7,10 +7,11 @@ Submitted 2/16/2026
 
 
 # Methods/Tests - Allison
-The first part of this lab was to learn how to effectively solder. This task was completed on a redboard as seen in image 1. The method followed was provided via a link in the lab manual. It essentially consisted of heating the copper lines, also known as traces, on the redboard itself, then holding the soldering iron to one side of the element being connected and the tin lead being held against the other and fed until completion. This practice can be seen in image 2 if it is looked at close enough. One thing that was essential was making sure the soldering iron was clean before starting a new spot. This was done by jabbing the hot iron into the ball of twisted brass. We were also given a tip outside of the tutorial document that it may be helpful to test a bit of the tin soldering lead on the hot iron before starting, so that practice was performed as well. As far as what was being soldered to the board, we followed the circuit provided in the lab manual. A reference is shown below in image 3. 
+The first part of this lab was to learn how to effectively solder. This task was completed on a redboard as seen in image 1. The method followed was provided in a tutorial page via the lab manual, but it essentially consisted of heating the copper lines on the redboard itself, then holding the soldering iron to one side of the element being connected and the tin solder lead being held against the other. This practice can be seen in image 2 if it is looked at close enough. One thing that was essential was making sure the soldering iron was clean before starting the next spot. This was done by jabbing the hot iron into the ball of twisted brass. We were also told outside of the tutorial document that it may be helpful to test a bit of the tin soldering lead wire on the hot iron before starting, so that practice was performed as well. As far as what was being soldered, we followed the circuit diagram provided in the lab manual as well as below in image 3.  
 
 <p align="center">
-  <img width="380" height="375" alt="image" src= "https://github.com/user-attachments/assets/7c82bf32-349a-4682-a3f7-ab27d501293e"
+  <img width="380" height="375" alt="image" src= "
+https://github.com/user-attachments/assets/83c9edb6-226b-4019-a71e-87587ec9ca8e"
 <br>
   <em>
   <br> Image 1. Top view of redboard after circuit was completed and soldered </em>
@@ -30,28 +31,65 @@ The first part of this lab was to learn how to effectively solder. This task was
   <br> Image 3. Reference circuit diagram for circuit built on redboard </em>
 </p>
 
-The second objective of this lab was to effectively analyze Kirchoff's Voltage and Current Laws and to apply Thevenin's theorems to the analysis of circuits. This was first done with our previously soldered circuit. The Direct Current Power Supply (DCPS) was used as the voltage source for this part. The voltage drop across each resistor was measured and recorded. we measured each resistor by placing the Digital Multimeter (DMM)in series with the element being analyzed. This method can be seen below in image 4. 
+The second objective of this lab was to effectively analyze Kirchhoff’s voltage law (KVL) and Kirchhoff’s current law (KCL), and to apply Thevenin’s and superposition theorems to the analysis of electrical circuits. This was first done with our previously soldered circuit. The Direct Current Power Supply (DCPS) was used as the voltage source for this part, and it supplied 10V. The voltage drop across each resistor was measured and recorded. We measured each resistor by placing the Digital Multimeter (DMM) in series with the element being analyzed. This method can be seen below in image 4. The equivalent resistance of the circuit was measured by connecting the positive and negative terminal wires to the respective DMM clamps as seen in image 5. The overall current for this circuit was also measured with the DMM by connecting the DMM in series with the DCPS and terminal wire of the circuit. Image 6 displays this method. 
+
 
 <p align="center">
-  <img width="501" height="600" alt="image" src= "https://github.com/user-attachments/assets/3fa9d6a5-57c3-41c8-9296-8e1c0097756f" />
+  <img width="501" height="600" alt="image" src= "https://github.com/user-attachments/assets/29a74d17-89bb-4690-b5d6-b73a9c40078d" />
 <br>
   <em>
-  <br> Image 4. Method of resistor measurement with Digital Multimeter on Resistor 3 from Image 3 </em>
+  <br> Image 4. Method of resistor measurement with Digital Multimeter </em>
 </p> 
-
-Next, we built another circuit on a prototyping breadboard that did not require soldering. The reference circuit provided in the lab manual can be seen below in image 5. The physical circuit build can be seen in the following images of analysis. The voltage drop across all resistors was measured using the DMM.
 
 <p align="center">
-  <img width="433" height="195" alt="Screenshot 2026-02-16 at 8 15 12 AM" src="https://github.com/user-attachments/assets/aecca192-2c58-432b-840d-1555225d0ecc" />
+  <img width="501" height="600" alt="image" src= "https://github.com/user-attachments/assets/918c50b9-16ef-41a6-95d6-7dcc567d2168" />
 <br>
   <em>
-  <br> Image 5. Reference circuit for the second objective provided via lab manual </em>
+  <br> Image 5. Equivalent resistance measurement method of soldered redboard </em>
+</p> 
+
+<p align="center">
+  <img width="501" height="600" alt="image" src= "https://github.com/user-attachments/assets/0f055746-1b7d-44f6-9f63-479b26c1e1e9" />
+<br>
+  <em>
+  <br> Image 6. Method of overall current of soldered circuit  </em>
 </p> 
 
 
-Lastly, the concept of seven and Norton a was applied and compared against real life data. The lab manual states, "Devon theorem states that all in your circuits, regardless of the number of components, can be expressed as a circuit with one equivalent, voltage source, and one equivalent resistance." Theref by measuring the terminals of the fourth resistor, we essentially sort circuit at the circuit at its load and we're able to measure the current. The last step was to measure the equivalent resistance of the whole passive circuit using the DMM.
+Next, we built another circuit on a prototyping breadboard that did not require soldering. The reference circuit provided in the lab manual can be seen below  in image 7. The physical circuit built can be seen in the following images of analysis. The voltage drop across all resistors was measured using the DMM. The clamps of the DMM were connected directly to the legs of the resistors. An example reading is shown in image 8 across R2 and R3. Also, the current across each resistor was measured by connecting the DMM in series with each. Image 9 shows this method on R1. With these values, Ohm’s law can be applied to KVL and KCL to compare expected versus real values. 
 
-*THERE ARE MORE PICTURES I HAVE I JUST NEEDED TO FIGURE OUT WHERE TO USE THEM*
+<p align="center">
+  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/b28b5f29-8539-411b-a08a-e74203cb1caf" />
+<br>
+  <em>
+  <br> Image 7. Reference circuit for the second objective provided via lab manual </em>
+</p> 
+
+<p align="center">
+  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/836af4ec-36a5-40c5-802c-db6ccbf18b15" />
+<br>
+  <em>
+  <br> Image 8. Method of measurement for voltage drop across resistors of breadboard circuit </em>
+</p>
+
+<p align="center">
+  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/d8621b17-26e2-4a92-90d0-cfe95b5218f9" />
+<br>
+  <em>
+  <br> Image 9. Method of measurement across individual resistors on breadboard circuit </em>
+</p>
+
+
+
+Lastly, the concept of Thevinin and Norton analysis was analyzed and compared against real life data. The lab manual states, “Thevenin’s Theorem states that all linear circuits, regardless of the number of components, can be expressed as a circuit with one equivalent voltage source and one equivalent resistance.” Therefore, we physically analyzed our circuit the same way we would on paper by making the fourth resistor the load bearing resistor by removing the fifth resistor. By measuring the terminals of the fourth resistor, we essentially short- circuited the circuit at its load and were able to measure the current. The last step was to measure the equivalent resistance of the whole passive circuit using the DMM. This was done by connecting the clamps of the DMM to the respective terminals of the circuit and can be seen below in image 10
+
+<p align="center">
+  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/ea1bfd33-4f61-46b6-8e61-f75048619936" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
 
 # Results - Ada
 
