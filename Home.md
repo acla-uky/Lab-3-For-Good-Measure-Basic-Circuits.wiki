@@ -66,14 +66,14 @@ Next, we built another circuit on a prototyping breadboard that did not require 
 </p> 
 
 <p align="center">
-  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/836af4ec-36a5-40c5-802c-db6ccbf18b15" />
+  <img width="404" height="550" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/836af4ec-36a5-40c5-802c-db6ccbf18b15" />
 <br>
   <em>
   <br> Image 8. Method of measurement for voltage drop across resistors of breadboard circuit </em>
 </p>
 
 <p align="center">
-  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/d8621b17-26e2-4a92-90d0-cfe95b5218f9" />
+  <img width="404" height="550" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/d8621b17-26e2-4a92-90d0-cfe95b5218f9" />
 <br>
   <em>
   <br> Image 9. Method of measurement across individual resistors on breadboard circuit </em>
@@ -84,7 +84,7 @@ Next, we built another circuit on a prototyping breadboard that did not require 
 Lastly, the concept of Thevinin and Norton analysis was analyzed and compared against real life data. The lab manual states, “Thevenin’s Theorem states that all linear circuits, regardless of the number of components, can be expressed as a circuit with one equivalent voltage source and one equivalent resistance.” Therefore, we physically analyzed our circuit the same way we would on paper by making the fourth resistor the load bearing resistor by removing the fifth resistor. By measuring the terminals of the fourth resistor, we essentially short- circuited the circuit at its load and were able to measure the current. The last step was to measure the equivalent resistance of the whole passive circuit using the DMM. This was done by connecting the clamps of the DMM to the respective terminals of the circuit and can be seen below in image 10
 
 <p align="center">
-  <img width="404" height="180" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/ea1bfd33-4f61-46b6-8e61-f75048619936" />
+  <img width="404" height="550" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/ea1bfd33-4f61-46b6-8e61-f75048619936" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
