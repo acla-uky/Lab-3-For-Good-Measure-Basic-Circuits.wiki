@@ -32,6 +32,12 @@ The first part of this lab was to learn how to effectively solder. This task was
 
 The second objective of this lab was to effectively analyze Kirchoff's Voltage and Current Laws and to apply Thevenin's theorems to the analysis of circuits. This was first done with our previously soldered circuit. The Direct Current Power Supply (DCPS) was used as the voltage source for this part. The voltage drop across each resistor was measured and recorded. we measured each resistor by placing the Digital Multimeter (DMM)in series with the element being analyzed. This method can be seen below in image 4. 
 
+<p align="center">
+  <img width="501" height="600" alt="image" src= "https://github.com/user-attachments/assets/3fa9d6a5-57c3-41c8-9296-8e1c0097756f" />
+<br>
+  <em>
+  <br> Image 4. Method of resistor measurement with Digital Multimeter on Resistor 3 from Image 3 </em>
+</p> 
 
 
 
