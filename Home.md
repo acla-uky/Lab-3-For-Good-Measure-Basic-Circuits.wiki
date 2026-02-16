@@ -39,8 +39,19 @@ The second objective of this lab was to effectively analyze Kirchoff's Voltage a
   <br> Image 4. Method of resistor measurement with Digital Multimeter on Resistor 3 from Image 3 </em>
 </p> 
 
+Next, we built another circuit on a prototyping breadboard that did not require soldering. The reference circuit provided in the lab manual can be seen below in image 5. The physical circuit build can be seen in the following images of analysis. The voltage drop across all resistors was measured using the DMM.
+
+<p align="center">
+  <img width="433" height="195" alt="Screenshot 2026-02-16 at 8 15 12 AM" src="https://github.com/user-attachments/assets/aecca192-2c58-432b-840d-1555225d0ecc" />
+<br>
+  <em>
+  <br> Image 5. Reference circuit for the second objective provided via lab manual </em>
+</p> 
 
 
+Lastly, the concept of seven and Norton a was applied and compared against real life data. The lab manual states, "Devon theorem states that all in your circuits, regardless of the number of components, can be expressed as a circuit with one equivalent, voltage source, and one equivalent resistance." Theref by measuring the terminals of the fourth resistor, we essentially sort circuit at the circuit at its load and we're able to measure the current. The last step was to measure the equivalent resistance of the whole passive circuit using the DMM.
+
+*THERE ARE MORE PICTURES I HAVE I JUST NEEDED TO FIGURE OUT WHERE TO USE THEM*
 
 # Results - Ada
 
