@@ -157,6 +157,16 @@ Using the same equation, we would expect the power supply to deliver a power of 
 
 
 # Discussion - Allison 
+There was much to learn from this lab. From working out kinks in how to properly measure a value to how to properly calculate Thevenin voltage, much knowledge was gained. 
+
+When using the truly measured values in application of KCL, the sum of currents is -5.3x10<sup>-6 </sup>A (rather than a perfect zero). However, this value is extremely close to zero, and there is most likely an unaccounted for resistance in wires that prevents this value from ever being a perfect zero in actuality. It is close enough that validating KCL can be done confidently. To support the likelihood that this small difference was due to natural resistance in the wires, we measured the resistance between each solder, none of the wire resistances were so far outside of the parasitic resistance of .3 ohms in order to suggest a bad solder
+
+On a similar note, the comparison of a theoretical KVL to the physical application made sense as well. While the sum of voltages was not a perfect zero, it was extremely tiny. This also makes it easy to confidently say KVL is supported in real life applications, as KCL was, as long as the expected values’ tolerances are slightly budging. 
+
+The difference in the power delivered by the power supply and the power dissipated by every resistor was nearly equal. The difference was -5.14x10<sup>-6</sup>. This makes sense because the equation for power is P=VI, and KCL and KVL ensure the sum of voltages and currents equal zero respectively. The power dissipated in total should be equivalent to the power dissipated across each resistor because of this. 
+
+Lastly, when calculating RTH, IN, and VTH, it was also made clear that real world application of these theorems align with the theoretical. 
+To find the Thevenin and Norton equivalents of a circuit, the terminals where the load connects were considered. To get the Thevenin voltage, the open-circuit voltage across those terminals was found (the voltage when nothing is connected to them). Then, to find the Thevenin resistance, I turned off all independent sources in the circuit (replacing voltage sources with wires and current sources with breaks) and calculated the total resistance seen from the same two terminals. The Norton current is found by shorting the output terminals and measuring the current that flows through that short. Once I had these values, I used the relationships between them I<sub>N</sub>= V<sub>Th</sub>/R<sub>Th</sub> to check that both the Thevenin and Norton models describe the same circuit behavior. The numbers measured on our real circuit aligned closely with that of this calculation. This again supports another theorem of theoretical to actual application. 
 
 
 # Conclusion - Ada
