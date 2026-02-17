@@ -150,9 +150,9 @@ After measuring the Thevenin resistance, Thevenin voltage, and Norton current us
 **Table 5: Thevenin and Norton**
 |  | Measured | Calculated
 |:-- | :--: | --:|
-|Voltage across R4 (Vth) (V) | 9.71 | 9.7012 |
-|Norton Current (In) (A) | 0.00253 | .0003856 |
-|Equivalent Resistance (Rth/Rn) (ohm) | 25180 | 24535 |
+|Voltage across R4 (Vth) (V) | 9.71 |9.7012|
+|Norton Current (In) (A) | 0.00253 |.0003856|
+|Equivalent Resistance (Rth/Rn) (ohm) | 25180 |24535|
 
 _Table 5. Displays the measured and calculated values for Vth, In, and Rth for Circuit 2_
 
